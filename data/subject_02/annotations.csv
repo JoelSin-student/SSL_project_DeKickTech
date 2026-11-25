@@ -1,44 +1,44 @@
 ﻿start_frame;end_frame;class;repetition
-166;211;L Straight;1
-215;254;L Straight;2
-264;298;L Straight;3
-299;342;L Straight;4
-344;383;L Straight;5
-389;424;L Straight;6
-427;462;L Straight;7
-463;503;L Straight;8
-506;540;L Straight;9
-543;580;L Straight;10
-599;641;R Straight;1
-643;679;R Straight;2
-686;720;R Straight;3
-725;760;R Straight;4
-763;800;R Straight;5
-807;836;R Straight;6
-845;876;R Straight;7
-881;912;R Straight;8
-916;948;R Straight;9
-955;987;R Straight;10
-1028;1058;L Hook;1
-1064;1110;L Hook;2
-1118;1157;L Hook;3
-1167;1203;L Hook;4
-1215;1250;L Hook;5
-1261;1296;L Hook;6
-1301;1341;L Hook;7
-1348;1390;L Hook;8
-1393;1432;L Hook;9
-1436;1472;L Hook;10
-1503;1545;R Hook;1
-1554;1594;R Hook;2
-1599;1638;R Hook;3
-1647;1686;R Hook;4
-1689;1734;R Hook;5
-1737;1777;R Hook;6
-1778;1819;R Hook;7
-1823;1863;R Hook;8
-1866;1905;R Hook;9
-1908;1948;R Hook;10
-1972;2017;L Upcut;1
-2031;2075;L Upcut;2
-2084;2132;L Upcut;3
+166;211;L_Straight;1
+215;254;L_Straight;2
+264;298;L_Straight;3
+299;342;L_Straight;4
+344;383;L_Straight;5
+389;424;L_Straight;6
+427;462;L_Straight;7
+463;503;L_Straight;8
+506;540;L_Straight;9
+543;580;L_Straight;10
+599;641;R_Straight;1
+643;679;R_Straight;2
+686;720;R_Straight;3
+725;760;R_Straight;4
+763;800;R_Straight;5
+807;836;R_Straight;6
+845;876;R_Straight;7
+881;912;R_Straight;8
+916;948;R_Straight;9
+955;987;R_Straight;10
+1028;1058;L_Hook;1
+1064;1110;L_Hook;2
+1118;1157;L_Hook;3
+1167;1203;L_Hook;4
+1215;1250;L_Hook;5
+1261;1296;L_Hook;6
+1301;1341;L_Hook;7
+1348;1390;L_Hook;8
+1393;1432;L_Hook;9
+1436;1472;L_Hook;10
+1503;1545;R_Hook;1
+1554;1594;R_Hook;2
+1599;1638;R_Hook;3
+1647;1686;R_Hook;4
+1689;1734;R_Hook;5
+1737;1777;R_Hook;6
+1778;1819;R_Hook;7
+1823;1863;R_Hook;8
+1866;1905;R_Hook;9
+1908;1948;R_Hook;10
+1972;2017;L_Upcut;1
+2031;2075;L_Upcut;2
+2084;2132;L_Upcut;3

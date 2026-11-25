@@ -1,0 +1,19 @@
+{
+  "subject_01_train_annotations": 128,
+  "subject_01_validation_annotations": 32,
+  "subject_02_ground_truth_annotations": 43,
+  "subject_02_predictions": 7304,
+  "map_at_0.30": 0.01245853493490418,
+  "map_at_0.50": 0.01109943707175168,
+  "map_at_0.75": 0.0031553978652413225,
+  "macro_f1": 0.0061716375778121885,
+  "missed_actions": 0,
+  "false_positive_detections": 7261,
+  "start_boundary_mae_frames": 5.162790697674419,
+  "end_boundary_mae_frames": 6.116279069767442,
+  "start_boundary_mae_seconds": 0.08604651162790698,
+  "end_boundary_mae_seconds": 0.10193798449612404,
+  "duration_mae_frames": 5.325581395348837,
+  "duration_mae_seconds": 0.08875968992248061,
+  "best_checkpoint_epoch": 97
+}
