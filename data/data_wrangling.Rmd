@@ -1,0 +1,52 @@
+---
+title: "Untitled"
+author: "Joël Singer"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+```{r}
+
+# Read files
+acc <- read.csv("subject_03/Awinda_003MmRr_2_tech_paos_acc.csv", sep = ";", check.names = FALSE)
+quat <- read.csv("subject_03/Awinda_003MmRr_2_tech_paos_quat.csv", sep = ";", check.names = FALSE)
+
+# Identify sensors
+sensors <- unique(sub(" [xyz]$", "", names(acc)[-1]))
+
+# Remove unwanted sensors
+sensors <- sensors[!grepl("^(L5|L3|T12|Neck|.*Hand|.*Toe)$", sensors)]
+
+# Select columns
+acc <- acc[, c("Frame", unlist(lapply(sensors, function(s)
+  paste0(s, " ", c("x", "y", "z")))))]
+
+quat <- quat[, c("Frame", unlist(lapply(sensors, function(s)
+  paste0(s, " q", 0:3))))]
+
+# Rename columns
+imu <- sprintf("imu_%02d", seq_along(sensors))
+
+names(acc) <- c("frame", unlist(lapply(imu, function(s)
+  paste0(s, "_", c("x", "y", "z")))))
+
+names(quat) <- c("frame", unlist(lapply(imu, function(s)
+  paste0(s, "_q", 0:3))))
+
+# Merge
+data <- merge(acc, quat, by = "frame", sort = FALSE)
+
+# Order columns
+data <- data[, c("frame", unlist(lapply(imu, function(s)
+  paste0(s, c("_x", "_y", "_z", "_q0", "_q1", "_q2", "_q3")))))]
+
+# Export
+write.table(data, quote = FALSE, "subject_03/imu_recording.csv", sep=";", row.names = FALSE)
+
+```
+

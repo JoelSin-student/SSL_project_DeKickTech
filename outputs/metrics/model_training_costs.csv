@@ -1,0 +1,4 @@
+model,unlabeled_pretraining_hours,annotated_training_instances,pretraining_seconds,finetuning_seconds,total_training_seconds,parameter_count,peak_gpu_memory_bytes
+Supervised TemporalMaxer,0.0,128,0.0,37.59199523925781,37.59199523925781,96660,
+LIMU-BERT-S1 + TemporalMaxer,0.021944444444444444,128,28.073678016662598,75.80963397026062,103.88331198692322,148364,
+LIMU-BERT-S1+S3+S4+S5 + TemporalMaxer,0.1988888888888889,128,239.44730520248413,76.69813942909241,316.14544463157654,148364,

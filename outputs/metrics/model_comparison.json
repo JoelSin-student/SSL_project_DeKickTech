@@ -1,0 +1,87 @@
+{
+  "metrics": {
+    "Supervised TemporalMaxer": {
+      "mAP @ 0.3": 0.03986281887017938,
+      "mAP @ 0.5": 0.03860749293026841,
+      "mAP @ 0.75": 0.015652101281458754,
+      "Macro F1": 0.006510128821298076,
+      "Micro F1": 0.01388418557399255,
+      "Mean start error (frames)": 4.414634146341464,
+      "Mean end error (frames)": 7.7073170731707314,
+      "Mean duration error (frames)": 5.829268292682927
+    },
+    "LIMU-BERT-S1 + TemporalMaxer": {
+      "mAP @ 0.3": 0.01086799640105798,
+      "mAP @ 0.5": 0.009112479025616226,
+      "mAP @ 0.75": 0.0033093439604933357,
+      "Macro F1": 0.0032805985961114883,
+      "Micro F1": 0.025815217391304348,
+      "Mean start error (frames)": 8.31578947368421,
+      "Mean end error (frames)": 7.368421052631579,
+      "Mean duration error (frames)": 9.578947368421053
+    },
+    "LIMU-BERT-S1+S3+S4+S5 + TemporalMaxer": {
+      "mAP @ 0.3": 0.001333250688682986,
+      "mAP @ 0.5": 0.001333250688682986,
+      "mAP @ 0.75": 0.0009587019101651671,
+      "Macro F1": 0.003113677536231884,
+      "Micro F1": 0.02091503267973856,
+      "Mean start error (frames)": 5.5625,
+      "Mean end error (frames)": 9.25,
+      "Mean duration error (frames)": 8.9375
+    }
+  },
+  "training_costs": [
+    {
+      "model": "Supervised TemporalMaxer",
+      "unlabeled_pretraining_hours": 0.0,
+      "annotated_training_instances": 128,
+      "pretraining_seconds": 0.0,
+      "finetuning_seconds": 37.59199523925781,
+      "total_training_seconds": 37.59199523925781,
+      "parameter_count": 96660,
+      "peak_gpu_memory_bytes": null
+    },
+    {
+      "model": "LIMU-BERT-S1 + TemporalMaxer",
+      "unlabeled_pretraining_hours": 0.021944444444444444,
+      "annotated_training_instances": 128,
+      "pretraining_seconds": 28.073678016662598,
+      "finetuning_seconds": 75.80963397026062,
+      "total_training_seconds": 103.88331198692322,
+      "parameter_count": 148364,
+      "peak_gpu_memory_bytes": null
+    },
+    {
+      "model": "LIMU-BERT-S1+S3+S4+S5 + TemporalMaxer",
+      "unlabeled_pretraining_hours": 0.1988888888888889,
+      "annotated_training_instances": 128,
+      "pretraining_seconds": 239.44730520248413,
+      "finetuning_seconds": 76.69813942909241,
+      "total_training_seconds": 316.14544463157654,
+      "parameter_count": 148364,
+      "peak_gpu_memory_bytes": null
+    }
+  ],
+  "baseline_saved_metrics": {
+    "subject_01_train_annotations": 128,
+    "subject_01_validation_annotations": 32,
+    "subject_02_ground_truth_annotations": 43,
+    "subject_02_predictions": 5863,
+    "map_at_0.30": 0.03986281887017938,
+    "map_at_0.50": 0.03860749293026841,
+    "map_at_0.75": 0.015652101281458754,
+    "macro_f1": 0.006510128821298076,
+    "missed_actions": 2,
+    "false_positive_detections": 5822,
+    "start_boundary_mae_frames": 4.414634146341464,
+    "end_boundary_mae_frames": 7.7073170731707314,
+    "start_boundary_mae_seconds": 0.07357723577235772,
+    "end_boundary_mae_seconds": 0.12845528455284552,
+    "duration_mae_frames": 5.829268292682927,
+    "duration_mae_seconds": 0.09715447154471545,
+    "best_checkpoint_epoch": 104
+  },
+  "methodological_caveat": "All three approaches use the supervised baseline normalization process: channel mean/std fit on all quaternion-preprocessed Subject 1 frames. Subject 1 validation regions remain excluded from SSL windows, but contribute to the global normalization statistics.",
+  "test_subject_count": 1
+}

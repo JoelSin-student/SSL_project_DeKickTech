@@ -1,0 +1,99 @@
+{
+  "sampling_rate": 60,
+  "n_imus": 15,
+  "channels_per_imu": 7,
+  "input_channels": 105,
+  "n_classes": 16,
+  "class_names": [
+    "L_Straight",
+    "R_Straight",
+    "L_Hook",
+    "R_Hook",
+    "L_Upcut",
+    "R_Upcut",
+    "L_Front",
+    "R_Front",
+    "L_Side",
+    "R_Side",
+    "L_HK",
+    "R_HK",
+    "L_MK",
+    "R_MK",
+    "L_LK",
+    "R_LK"
+  ],
+  "pretrain_window_size": 120,
+  "pretrain_stride": 60,
+  "pretrain_batch_size": 32,
+  "pretrain_epochs": 300,
+  "pretrain_learning_rate": 0.0001,
+  "pretrain_weight_decay": 0.0001,
+  "pretrain_patience": 15,
+  "pretrain_val_fraction": 0.2,
+  "pretrain_guard_frames": 30,
+  "mask_ratio": 0.15,
+  "batch_size": 4,
+  "finetune_epochs": 300,
+  "encoder_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "finetune_weight_decay": 0.0001,
+  "finetune_patience": 15,
+  "temporalmaxer_feature_dim": 128,
+  "num_pyramid_levels": 2,
+  "maxpool_kernel_size": 20,
+  "maxpool_stride": 2,
+  "regression_ranges": [
+    [
+      0,
+      36
+    ],
+    [
+      36,
+      128
+    ]
+  ],
+  "crop_size": 96,
+  "crop_stride": 48,
+  "dropout": 0.1,
+  "inference_window_size": 192,
+  "inference_stride": 48,
+  "score_threshold": 0.05,
+  "nms_threshold": 0.5,
+  "tiou_thresholds": [
+    0.3,
+    0.5,
+    0.75
+  ],
+  "split_seed": 42,
+  "random_seed": 42,
+  "normalization_epsilon": 1e-06,
+  "strict_pretraining_exclusion": true,
+  "experiment_name": "limu_bert_s1",
+  "model_config": {
+    "hidden": 72,
+    "hidden_ff": 144,
+    "feature_num": 105,
+    "n_layers": 4,
+    "n_heads": 4,
+    "seq_len": 192,
+    "emb_norm": true
+  },
+  "mask_config": {
+    "mask_ratio": 0.15,
+    "mask_alpha": 6,
+    "max_gram": 10,
+    "mask_prob": 0.8,
+    "replace_prob": 0.0
+  },
+  "pretraining_subjects": [
+    1
+  ],
+  "train_windows": 35,
+  "validation_windows": 12,
+  "best_epoch": 226,
+  "best_val_reconstruction_loss": 0.5811689496040344,
+  "total_training_seconds": 28.073678016662598,
+  "peak_gpu_memory_bytes": null,
+  "torch_version": "2.15.0",
+  "device": "cpu"
+}

@@ -1,0 +1,38 @@
+{
+  "sampling_rate": 60,
+  "input_channels": 105,
+  "num_classes": 16,
+  "feature_dim": 128,
+  "num_pyramid_levels": 2,
+  "maxpool_kernel_size": 20,
+  "maxpool_stride": 2,
+  "regression_ranges": [
+    [
+      0,
+      36
+    ],
+    [
+      36,
+      128
+    ]
+  ],
+  "batch_size": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 300,
+  "patience": 15,
+  "dropout": 0.1,
+  "classification_loss": "focal",
+  "regression_loss": "diou",
+  "score_threshold": 0.05,
+  "nms_threshold": 0.5,
+  "tiou_thresholds": [
+    0.3,
+    0.5,
+    0.75
+  ],
+  "random_seed": 42,
+  "crop_length": 96,
+  "crop_stride": 48,
+  "guard_frames": 0
+}
